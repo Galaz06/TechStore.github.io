@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/product.css">
+    <link rel="icon" sizes="64x64" href="../img/logo/logo_favicon.png">
+    <title></title>
+</head>
+<body>
+    <header class="header">
+        <div class="grid-container">
+            <div class="logo-header">
+                <div class="icons-header">
+                    <label for="burger-menu">
+                        <i class="bi bi-list" id="menu-icon"></i>
+                    </label>
+                </div>
+
+                <div class="line-header"></div>
+
+                <input type="checkbox" id="burger-menu">
+
+                <div class="logo">
+                    <div class="cpu">
+                        <i class="bi bi-cpu"></i>
+                    </div>
+                    <h1>TechStore</h1>
+                </div>
+            </div>
+
+            <div class="search-bar">
+                <input type="text" placeholder="¿Qué estás buscando?">
+                <div id="line-search"></div>
+                <div class="button-search">
+                    <i class="bi bi-search"></i>
+                </div>
+            </div>
+
+            <div class="user-header" id="nose">
+                <div class="icons-header" id="login">
+                    <i class="bi bi-person"></i>
+                    <div class="user-text">
+                        <p>¡Hola!</p>
+                        <strong>Inicia sesión</strong>
+                    </div>
+                </div>
+
+                <div class="login-container">
+                    <form id="form">
+
+                        <label for="email">Correo</label>
+                        <input type="email" name="email" id="email" placeholder="Ingresa tu correo">
+                        <br>
+                        <label for="password">Contraseña</label>
+                        <input type="password" name="password" id="password" placeholder="Ingresa tu contraseña" >
+                        <br>
+                        <button type="submit" id="button-login"><b>Iniciar Sesión</b></button>
+                        <p>¿No tienes cuenta? <span><a href="">Registrate</a></span></p>
+                    </form>
+                </div>
+
+                <div class="cart">
+                    <i class="bi bi-cart2"></i>
+                    <span id="num-all-products"></span>
+                    <div class="cart-container">
+                        <h2 id="tittle-cart">Tus productos</h2>
+                        <div class="selected-products">
+                            <div class="empty-cart">
+                                <img src="../img/others/Captura de pantalla 2026-02-23 174529.png" alt="">
+                                <p>Tu carrito está vacío</p>
+                            </div>
+                        </div>
+                        <div class="summary">
+                            <div class="total">
+                                <p>Total con transferencia:</p>
+                                <p id="total-transfer">$0</p>
+                            </div>
+                            <div class="total">
+                                <p>Total con otros medios de pago:</p>
+                                <p id="total-others">$0</p>
+                            </div>
+                        </div>
+                        <div class="buttons-cart">
+                            <button id="to-cart"><b>Ir al carrito</b></button>
+                            <button id="to-pay"><b>Continuar con el pago</b></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="nav-bar">
+
+            <div class="logo-nav">
+                <div class="logo">
+                    <div class="cpu">
+                        <i class="bi bi-cpu"></i>
+                    </div>
+                    <h1>TechStore</h1>
+                </div>
+                <input type="checkbox" name="" id="close-menu">
+                <div class="icons-header">
+                    <label for="burger-menu">
+                        <i class="bi bi-x-lg" id="close-icon"></i>
+                    </label>
+                </div>
+            </div>
+            <ul class="ul-links">
+                <li class="li-links" ><a href="#" class="links" >Tecnología  <span class="arrow" >﹀</span></a></li>
+                <li class="li-links" ><a href="#" class="links" >Hardware <span class="arrow" >﹀</span></a></li>
+                <li class="li-links" ><a href="#" class="links" >Periféricos <span class="arrow" >﹀</span></a></li>
+                <li class="li-links" ><a href="#" class="links" >Electro <span class="arrow" >﹀</span></a></li>
+                <li class="li-links" ><a href="#" class="links" >Redes <span class="arrow" >﹀</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <div class="breadcrumb">
+            <a href="../index.html" id="menu_nose">Menú</a>
+            <p>/</p>
+        </div>
+        <section class="product-container">
+            <div class="product-img">
+                <div class="img-product-container">
+        
+                </div>
+                <div class="nav-images">
+                </div>
+            </div>
+            <div class="product">
+                <div class="product-info">
+                    <div class="product-tittle">
+                        <span class="brand-product"></span>
+                        <h2 class="description-product"></h2>
+                    </div>
+                    <div class="sku"></div>
+
+                    <div class="line-info-product"></div>
+
+                    <div class="price-product">
+                        <div class="discount-offer"></div>
+                        <div class="offer-price"></div>
+                        <div class="discount-others-pay"></div>
+                        <div class="others-pay-price"></div>
+                        <div class="normal-price"></div>
+                    </div>
+                </div>
+
+                <div class="buttons-product">
+                    <button id="pay-now"><strong>Comprar ahora</strong></button>
+                    <button id="add-cart"><strong>Agregar al carro</strong></button>
+                </div>
+
+                <div class="tittle-delivery">
+                    <p>Entrega</p>
+                </div>
+                <div class="hello">
+                    <div class="delivery">
+                        <div class="order-delivery">
+                            <div class="delivery-methods">
+                                <i class="bi bi-truck"></i>
+                                <p>Envío a domicilio</p>
+                            </div>
+                            <div class="availability"><p><strong>Disponible</strong></p></div>
+                        </div>
+
+                        <div class="order-delivery">
+                            <div class="delivery-methods">
+                                <i class="bi bi-shop"></i>
+                                <p>Retiro en tienda</p>
+                            </div>
+                            <div class="availability"><p><strong>Disponible</strong></p></div>
+                        </div>
+
+                        <div class="order-delivery">
+                            <div class="delivery-methods">
+                                <i class="bi bi-box-seam"></i>
+                                <p>Retiro en un punto</p>
+                            </div>
+                            <div class="availability"><p><strong>Disponible</strong></p></div>
+                        </div>
+                    </div>
+                    <div class="more-methods">
+                        <p>Mostrar más formas de entrega</p>
+                        <i class="bi bi-chevron-right"></i>
+                    </div>
+                </div>
+                
+
+                <div class="returns">
+                    <p>Cambios y devoluciones</p>
+                    <i class="bi bi-chevron-right"></i>
+                </div>
+            </div>
+        </section>
+
+        <section class="extra-info-product">
+            <div class="long-description">
+                <div class="nose-que-poner">
+                    <p>Descripción</p>
+                    <i class="bi bi-chevron-right"></i>
+                </div>
+                <div class="long-description-1">
+                </div>  
+                    
+            </div>
+            <div class="characteristics">
+                <div class="nose-que-poner-1">
+                    <p>Todas las caracteristícas</p>
+                    <i class="bi bi-chevron-right"></i>
+                </div>
+                <div class="characteristics-1">
+                </div>  
+            </div>
+
+        </section>
+
+        <div class="tittle-carousel">
+            <p>Productos similares</p>
+        </div>
+
+        <div class="carousel-wrapper">
+            <button class="carousel-btn carousel-btn--prev">
+                <i class="bi bi-chevron-left"></i>
+            </button>
+
+            <section class="carousel">
+            </section>
+
+            <button class="carousel-btn carousel-btn--next">
+                <i class="bi bi-chevron-right"></i>
+            </button>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="company-container">
+            <div class="div-footer" id="start-footer">
+                <h3>TechStore</h3>
+                <p>TechStore es una empresa dedicada a la venta de productos tecnológicos, ofreciendo calidad, innovación y soluciones confiables para el uso diario, con un enfoque en la satisfacción del cliente.</p>
+            </div>
+            <div class="div-footer">
+                <h3>Ayuda</h3>
+                <div class="links-footer">
+                    <a href="#">Centro de ayuda</a>
+                    <a href="#">Seguimiento de mi compra</a>
+                    <a href="#">Formulario de contactos</a>
+                    <a href="#">Bases de concursos</a>
+                </div>
+            </div>
+            <div class="div-footer">
+                <h3>Nosotros</h3>
+                <div class="links-footer">
+                    <a href="#">Quienes somos</a>
+                    <a href="#">Ventas corporativas</a>
+                    <a href="#">terminos y condiciones</a>
+                </div>
+            </div>
+            <div class="div-footer">
+                <h3>Encuéntranos</h3>
+                <div class="links-footer">
+                    <div class="links-footer" id="social-networks">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                    <p>Gral Freire 101, La Cisterna, Región Metropolitana</p>
+                </div>
+            </div>
+        </div>
+        <div class="div-footer" id="end-footer">
+            <p>&copy; 2026 TechStore  -  Creado por Matías Galaz</p>
+        </div>
+    </footer>
+    
+    <script type="module" src="../js/product.js"></script>
+</body>
+</html>

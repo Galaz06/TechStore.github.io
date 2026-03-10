@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>                                         
+    <meta charset="UTF-8">
+    <meta name="author" content="Matías Galaz">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" sizes="64x64" href="img/logo/logo_favicon.png">
+    <title>TechStore</title>
+</head>
+<body>
+    <header class="header">
+        <div class="grid-container">
+            <div class="logo-header">
+                <div class="icons-header">
+                    <label for="burger-menu">
+                        <i class="bi bi-list" id="menu-icon"></i>
+                    </label>
+                </div>
+
+                <div class="line-header"></div>
+
+                <input type="checkbox" id="burger-menu">
+
+                <div class="logo">
+                    <div class="cpu">
+                        <i class="bi bi-cpu"></i>
+                    </div>
+                    <h1>TechStore</h1>
+                </div>
+            </div>
+
+            <div class="search-bar">
+                <input type="text" placeholder="¿Qué estás buscando?">
+                <div id="line-search"></div>
+                <div class="button-search">
+                    <i class="bi bi-search"></i>
+                </div>
+            </div>
+
+            <div class="user-header" id="nose">
+                <div class="icons-header" id="login">
+                    <i class="bi bi-person"></i>
+                    <div class="user-text">
+                        <p>¡Hola!</p>
+                        <strong>Inicia sesión</strong>
+                    </div>
+                </div>
+
+                <div class="login-container">
+                    <form id="form">
+
+                        <label for="email">Correo</label>
+                        <input type="email" name="email" id="email" placeholder="Ingresa tu correo">
+                        <br>
+                        <label for="password">Contraseña</label>
+                        <input type="password" name="password" id="password" placeholder="Ingresa tu contraseña" >
+                        <br>
+                        <button type="submit" id="button-login"><b>Iniciar Sesión</b></button>
+                        <p>¿No tienes cuenta? <span><a href="">Registrate</a></span></p>
+                    </form>
+                </div>
+
+                <div class="cart">
+                    <i class="bi bi-cart2"></i>
+                    <span id="num-all-products"></span>
+                    <div class="cart-container">
+                        <h2 id="tittle-cart">Tus productos</h2>
+                        <div class="selected-products">
+                            <div class="empty-cart">
+                                <img src="img\others\Captura de pantalla 2026-02-23 174529.png" alt="">
+                                <p>Tu carrito está vacío</p>
+                            </div>
+                        </div>
+                        <div class="summary">
+                            <div class="total">
+                                <p>Total con transferencia:</p>
+                                <p id="total-transfer">$0</p>
+                            </div>
+                            <div class="total">
+                                <p>Total con otros medios de pago:</p>
+                                <p id="total-others">$0</p>
+                            </div>
+                        </div>
+                        <div class="buttons-cart">
+                            <button id="to-cart"><b>Ir al carrito</b></button>
+                            <button id="to-pay"><b>Continuar con el pago</b></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="nav-bar">
+
+            <div class="logo-nav">
+                <div class="logo">
+                    <div class="cpu">
+                        <i class="bi bi-cpu"></i>
+                    </div>
+                    <h1>TechStore</h1>
+                </div>
+                <input type="checkbox" name="" id="close-menu">
+                <div class="icons-header">
+                    <label for="burger-menu">
+                        <i class="bi bi-x-lg" id="close-icon"></i>
+                    </label>
+                </div>
+            </div>
+            <ul class="ul-links">
+                <li class="li-links" ><a href="#" class="links" >Tecnología  <span class="arrow" >﹀</span></a></li>
+                <li class="li-links" ><a href="#" class="links" >Hardware <span class="arrow" >﹀</span></a></li>
+                <li class="li-links" ><a href="#" class="links" >Periféricos <span class="arrow" >﹀</span></a></li>
+                <li class="li-links" ><a href="#" class="links" >Electro <span class="arrow" >﹀</span></a></li>
+                <li class="li-links" ><a href="#" class="links" >Redes <span class="arrow" >﹀</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="slider-container">
+            <div class="slider">
+                <img src="img\sliders\silderPC-1.jpg" alt="" class="img-1">
+                <img src="img\sliders\sliderPC-2.jpg" alt="" class="img-1">
+                <img src="img\sliders\sliderPC-3.jpg" alt="" class="img-1">
+                <img src="img\sliders\sliderPC-4.jpg" alt="" class="img-1">
+                <img src="img\sliders\sliderPC-5.jpg" alt="" class="img-1">
+
+                <img src="img\sliders\sliderMovil-1.jpg" alt="" class="img-2">
+                <img src="img\sliders\sliderMovil-2.jpg" alt="" class="img-2">
+                <img src="img\sliders\sliderMovil-3.jpg" alt="" class="img-2">
+                <img src="img\sliders\sliderMovil-4.jpg" alt="" class="img-2">
+                <img src="img\sliders\sliderMovil-5.jpg" alt="" class="img-2">
+            </div>
+
+            <button id="button-back"><i class="bi bi-arrow-left"></i></button>
+            <button id="button-next"><i class="bi bi-arrow-right"></i></button>
+        </section>
+
+        <div class="sections-container">
+
+            <div class="tittle-products">
+                <h1>Ofertas imperdibles</h1>
+            </div>
+
+            <section class="products-container">
+                <div href="html/product.html" class="products" data-id="001">
+                    <img src="img/products/ASUS DUAL 5060 ti/001_1.png" alt="">
+                    <div class="products-info">
+                        <div class="title">
+                            <div class="brand"><strong>ASUS</strong></div>
+                            <span class="description">Tarjeta de Video ASUS DUAL NVIDIA GeForce RTX 5060 Ti OC Edition</span>
+                        </div>
+                        <div class="price">
+                            <p class="discount"><strong>24%</strong></p>
+                            <p class="new-price">$609.990</p>
+                            <p class="old-price"><s>$799.999</s></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products" data-id="002">
+                    <img src="img/products/RYZEN 7600/002_1.jpg" alt="">
+                    <div class="products-info">
+                        <div class="title">
+                            <div class="brand"><strong>AMD</strong></div>
+                            <span class="description">Procesador AMD Ryzen 5 7600, AM5, 3.8 GHz, 6 Núcleos</span>
+                        </div>
+                        <div class="price">
+                            <p class="discount"><strong>39%</strong></p>
+                            <p class="new-price">$214.990</p>
+                            <p class="old-price"><s>$352.990</s></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products" data-id="003">
+                    <img src="img\products\ASUS B650M-AYM\003_1.webp" alt="">
+                    <div class="products-info">
+                        <div class="title">
+                            <div class="brand"><strong>ASUS</strong></div>
+                            <span class="description">Placa Madre ASUS B650M-AYW WiFi, Socket AM5, 2x DDR5, 2x NVMe, Wi-Fi 6</span>
+                        </div>
+                        <div class="price">
+                            <p class="discount"><strong>46%</strong></p>
+                            <p class="new-price">$134.990</p>
+                            <p class="old-price"><s>$249.990</s></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products" data-id="004">
+                    <img src="img/products/LOGITECH G PRO/004_1.webp" alt="">
+                    <div class="products-info">
+                        <div class="title">
+                            <div class="brand"><strongs>LOGITECH</strong></div>
+                            <span class="description">Mouse Gamer Inalámbrico Logitech G Pro X Superlight, Lightspeed</span>
+                        </div>
+                        <div class="price">
+                            <p class="discount"><strong>41%</strong></p>
+                            <p class="new-price">$99.990</p>
+                            <p class="old-price"><s>$169.990</s></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products" data-id="005">
+                    <img src="img/products/MSI MAG CORELIQUID A15/005_1.webp" alt="">
+                    <div class="products-info">
+                        <div class="title">
+                            <div class="brand"><strong>MSI</strong></div>
+                            <span class="description">Refrigeración Líquida MSI MAG CORELIQUID A15 240 ARGB 240mm</span>
+                        </div>
+                        <div class="price">
+                            <p class="discount"><strong>23%</strong></p>
+                            <p class="new-price">$84.990</p>
+                            <p class="old-price"><s>$109.990</s></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products" data-id="006">
+                    <img src="img/products/HYPERX CLOUD JET/006_1.avif" alt="">
+                    <div class="products-info">
+                        <div class="title">
+                            <div class="brand"><strong>HyperX</strong></div>
+                            <span class="description">Audífonos Gamer Inalámbricos HyperX Cloud Jet, Wireless 2.4GHz</span>
+                        </div>
+                        <div class="price">
+                            <p class="discount"><strong>52%</strong></p>
+                            <p class="new-price">$42.990</p>
+                            <p class="old-price"><s>$89.990</s></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products" data-id="007">
+                    <img src="img/products/CORSAIR 4000D FRAME/007_1.webp" alt="">
+                    <div class="products-info">
+                        <div class="title">
+                            <div class="brand"><strong>CORSAIR</strong></div>
+                            <span class="description">Gabinete Gamer Corsair FRAME 4000D, Modular, Vidrio Templado, USB-C, E-ATX</span>
+                        </div>
+                        <div class="price">
+                            <p class="discount"><strong>20%</strong></p>
+                            <p class="new-price">$79.990</p>
+                            <p class="old-price"><s>$99.990</s></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products" data-id="008">
+                    <img src="img/products/ASUS TUF Gaming VG249QM5A/008_1.png" alt="">
+                    <div class="products-info">
+                        <div class="title">
+                            <div class="brand"><strong>ASUS</strong></div>
+                            <span class="description">Monitor Gamer ASUS TUF Gaming VG249QM5A 23.8" FHD, 240Hz, 0.3ms, HDR10</span>
+                        </div>
+                        <div class="price">
+                            <p class="discount"><strong>41%</strong></p>
+                            <p class="new-price">$129.990</p>
+                            <p class="old-price"><s>$219.990</s></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products" data-id="009">
+                    <img src="img/products/REDRAGION FENRIS GM301/009_1.webp" alt="">
+                    <div class="products-info">
+                        <div class="title">
+                            <div class="brand"><strong>REDRAGON</strong></div>
+                            <span class="description">Micrófono para Streaming Redragon Fenris GM301, RGB, Montura Anti Vibración</span>
+                        </div>
+                        <div class="price">
+                            <p class="discount"><strong>34%</strong></p>
+                            <p class="new-price">$52.990</p>
+                            <p class="old-price"><s>$79.990</s></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products" data-id="010">
+                    <img src="img/products/MSI 5060 GAMING OC/010_1.webp" alt="">
+                    <div class="products-info">
+                        <div class="title">
+                            <div class="brand"><strong>MSI</strong></div>
+                            <span class="description">Tarjeta de Video MSI NVIDIA GeForce RTX 5060 GAMING OC, 8GB GDDR7</span>
+                        </div>
+                        <div class="price">
+                            <p class="discount"><strong>24%</strong></p>
+                            <p class="new-price">$409.990</p>
+                            <p class="old-price"><s>$499.990</s></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products" data-id="011">
+                    <img src="img/products/ASUS Z890-E/011_1.webp" alt="">
+                    <div class="products-info">
+                        <div class="title">
+                            <div class="brand"><strong>ASUS</strong></div>
+                            <span class="description">Placa Madre ASUS ROG STRIX Z890-E GAMING WiFi, Socket 1851</span>
+                        </div>
+                        <div class="price">
+                            <p class="discount"><strong>11%</strong></p>
+                            <p class="new-price">$939.990</p>
+                            <p class="old-price"><s>$1.225.990</s></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products" data-id="012">
+                    <img src="img/products/COUGAR  HOTROD BLACK/012_1.jpg" alt="">
+                    <div class="products-info">
+                        <div class="title">
+                            <div class="brand"><strong>COUGAR</strong></div>
+                            <span class="description">Silla Gamer Cougar Hotrod Black, Almohadillas c/ Ajuste Altura, Reposabrazos 3D</span>
+                        </div>
+                        <div class="price">
+                            <p class="discount"><strong>39%</strong></p>
+                            <p class="new-price">$249.990</p>
+                            <p class="old-price"><s>$399.990</s></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products" data-id="013">
+                    <img src="img/products/KIGSTON FURY 16GB 3200MHZ/013_1.webp" alt="">
+                    <div class="products-info">
+                        <div class="title">
+                            <div class="brand"><strong>KINGSTON</strong></div>
+                            <span class="description">Memoria RAM DDR4 16GB 3200MT/s Kingston FURY Beast</span>
+                        </div>
+                        <div class="price">
+                            <p class="discount"><strong>24%</strong></p>
+                            <p class="new-price">$139.990</p>
+                            <p class="old-price"><s>$269.990</s></p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="products" data-id="014">
+                    <img src="img/products/ASUS TUF  A15/014_1.png" alt="">
+                    <div class="products-info">
+                        <div class="title">
+                            <div class="brand"><strong>ASUS</strong></div>
+                            <span class="description">Notebook Gamer ASUS TUF A15 FA506NC, RTX 3050, Ryzen 5 7535HS, RAM 8GB</span>
+                        </div>
+                        <div class="price">
+                            <p class="discount"><strong>33%</strong></p>
+                            <p class="new-price">$729.990</p>
+                            <p class="old-price"><s>$1.089.990</s></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products" data-id="015">
+                    <img src="img/products/LOGITECH G502/015_1.webp" alt="">
+                    <div class="products-info">
+                        <div class="title">
+                            <div class="brand"><strong>LOGITECH</strong></div>
+                            <span class="description">Mouse Gamer Logitech G502 Hero, Gaming Mouse</span>
+                        </div>
+                        <div class="price">
+                            <p class="discount"><strong>17%</strong></p>
+                            <p class="new-price">$49.990</p>
+                            <p class="old-price"><s>$59.990</s></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products" data-id="016">
+                    <img src="img/products/COUGAR E-STAR 120 Luffy/016_1.avif" alt="">
+                    <div class="products-info">
+                        <div class="title">
+                            <div class="brand"><strong>COUGAR</strong></div>
+                            <span class="description">Escritorio Eléctrico Cougar E-Star 120 Luffy, Edición Limitada One Piece</span>
+                        </div>
+                        <div class="price">
+                            <p class="discount"><strong>50%</strong></p>
+                            <p class="new-price">$199.990</p>
+                            <p class="old-price"><s>$399.990</s></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div class="products-list">
+                <div class="list-container">
+                    <p>Páginas: </p>
+                    <div id="selected-page">
+                        <p>1</p>
+                    </div>
+                    <p class="hola">2</p>
+                    <p class="hola"> > </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="company-container">
+            <div class="div-footer" id="start-footer">
+                <h3>TechStore</h3>
+                <p>TechStore es una empresa dedicada a la venta de productos tecnológicos, ofreciendo calidad, innovación y soluciones confiables para el uso diario, con un enfoque en la satisfacción del cliente.</p>
+            </div>
+            <div class="div-footer">
+                <h3>Ayuda</h3>
+                <div class="links-footer">
+                    <a href="#">Centro de ayuda</a>
+                    <a href="#">Seguimiento de mi compra</a>
+                    <a href="#">Formulario de contactos</a>
+                    <a href="#">Bases de concursos</a>
+                </div>
+            </div>
+            <div class="div-footer">
+                <h3>Nosotros</h3>
+                <div class="links-footer">
+                    <a href="#">Quienes somos</a>
+                    <a href="#">Ventas corporativas</a>
+                    <a href="#">terminos y condiciones</a>
+                </div>
+            </div>
+            <div class="div-footer">
+                <h3>Encuéntranos</h3>
+                <div class="links-footer">
+                    <div class="links-footer" id="social-networks">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                    <p>Gral Freire 101, La Cisterna, Región Metropolitana</p>
+                </div>
+            </div>
+        </div>
+        <div class="div-footer" id="end-footer">
+            <p>&copy; 2026 TechStore  -  Creado por Matías Galaz</p>
+        </div>
+    </footer>
+
+
+    <script type="module" src="./js/menu.js"></script>
+</body>
+</html>
